@@ -1,5 +1,5 @@
 * Goal:
-    * Cheaper, Lighter, Portable, Easier, Decentralized, App-like but non-app Kiosk Platform.
+    * Cheaper, Portable, Easier, Decentralized, App-like but non-app Kiosk Platform.
     * Examples
         * Coffee Franchise
 
