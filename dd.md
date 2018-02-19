@@ -1,3 +1,10 @@
+ Sorry for delayed work. I was on a vacation until last week.
+I'm looking into this issue now but need your confirmation.
+
+- Shouldn't we need to implement the async hooks wrapper(e.g. napi_async_init) first before implementing this feature?
+I found this issue but didn't find any follow-up change in C++ wrapper side. Is my understanding correct?
+If so, I'll start to implement the async hooks wrapper first. Thoughts?
+
 성대현
  - 인덱스디비 완료
  - 바카디 컨트리뷰션(?) 1커밋
